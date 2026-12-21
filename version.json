@@ -1,7 +1,7 @@
 {
-    "versionCode":  16,
-    "versionName":  "3.6.1",
-    "apkUrl":  "https://github.com/kenysmiles/HS-TFT-Releases/releases/download/v3.6.1/HSTFT-3.0.0.apk",
-    "pluginApkUrl":  "https://github.com/kenysmiles/HS-TFT-Releases/releases/download/v3.6.1/HSTFT-AutoTap-Plugin.apk",
-    "notes":  "HSTFT v3.6.1: Meta đa nguồn (Coaching, MetaTFT, TFTAcademy, Tactics.tools), chọn Lõi cho Bài tủ, Cẩm nang Lõi -\u003e Bài, icon gợi ý tướng chuẩn TFT góc phải trên, tách thanh công cụ hệ thống \u0026 kênh cập nhật tự động HS-TFT-Releases."
+    "versionCode":  17,
+    "versionName":  "3.6.2",
+    "apkUrl":  "https://github.com/kenysmiles/HS-TFT-Releases/releases/download/v3.6.2/HSTFT-3.0.0.apk",
+    "pluginApkUrl":  "https://github.com/kenysmiles/HS-TFT-Releases/releases/download/v3.6.2/HSTFT-AutoTap-Plugin.apk",
+    "notes":  "HSTFT v3.6.2: Khắc phục triệt để lỗi dừng ứng dụng khi khởi động (WindowInsetsController trước setContentView), giữ tách thanh công cụ hệ thống, Meta đa nguồn, chọn Lõi Bài tủ \u0026 Cẩm nang Lõi -\u003e Bài."
 }
