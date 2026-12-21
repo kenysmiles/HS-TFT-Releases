@@ -1,7 +1,7 @@
 {
-    "versionCode":  17,
-    "versionName":  "3.6.2",
-    "apkUrl":  "https://github.com/kenysmiles/HS-TFT-Releases/releases/download/v3.6.2/HSTFT-3.0.0.apk",
-    "pluginApkUrl":  "https://github.com/kenysmiles/HS-TFT-Releases/releases/download/v3.6.2/HSTFT-AutoTap-Plugin.apk",
-    "notes":  "HSTFT v3.6.2: Khắc phục triệt để lỗi dừng ứng dụng khi khởi động (WindowInsetsController trước setContentView), giữ tách thanh công cụ hệ thống, Meta đa nguồn, chọn Lõi Bài tủ \u0026 Cẩm nang Lõi -\u003e Bài."
+    "versionCode":  18,
+    "versionName":  "3.6.3",
+    "apkUrl":  "https://github.com/kenysmiles/HS-TFT-Releases/releases/download/v3.6.3/HSTFT-3.0.0.apk",
+    "pluginApkUrl":  "https://github.com/kenysmiles/HS-TFT-Releases/releases/download/v3.6.3/HSTFT-AutoTap-Plugin.apk",
+    "notes":  "HSTFT v3.6.3: Gộp nhánh v3.6.2 (Meta đa nguồn, Lõi -\u003e Bài, icon cửa hàng game, fix crash khởi động) với các nâng cấp trên máy (Xoay bài \u0026 quét bảng Chuẩn bị đội hình, tab Tướng/Trang bị/Phần thưởng UTF-8 sạch, lưu vị trí bong bóng, kéo vào X đóng hoàn toàn app)."
 }
