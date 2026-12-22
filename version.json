@@ -1,9 +1,6 @@
 {
-    "versionCode":  20,
-    "versionName":  "3.7.1",
-    "pluginVersionCode":  6,
-    "pluginVersionName":  "1.3.1",
-    "apkUrl":  "https://github.com/kenysmiles/HS-TFT-Releases/releases/download/v3.7.1/HSTFT-3.0.0.apk",
-    "pluginApkUrl":  "https://github.com/kenysmiles/HS-TFT-Releases/releases/download/v3.7.1/HSTFT-AutoTap-Plugin.apk",
-    "notes":  "HSTFT v3.7.1: Cập nhật icon gợi ý tướng Shop sang Mẫu 4 (Logo ĐTCL tròn 25x25 px) đặt gọn bên trong góc trên phải thẻ tướng."
+    "versionCode":  21,
+    "versionName":  "3.8.0",
+    "apkUrl":  "https://github.com/kenysmiles/HS-TFT-Releases/releases/download/v3.8.0/HSTFT-3.0.0.apk",
+    "notes":  "HSTFT v3.8.0: Loại bỏ hoàn toàn tính năng \u0026 plugin AutoTap (gọn nhẹ, an toàn 100%), đồng bộ \u0026 khóa cứng chữ ký phát hành chính thức trên mọi máy build."
 }
