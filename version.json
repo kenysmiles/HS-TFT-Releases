@@ -1,9 +1,9 @@
 {
-    "versionCode":  19,
-    "versionName":  "3.7.0",
+    "versionCode":  20,
+    "versionName":  "3.7.1",
     "pluginVersionCode":  6,
     "pluginVersionName":  "1.3.1",
-    "apkUrl":  "https://github.com/kenysmiles/HS-TFT-Releases/releases/download/v3.7.0/HSTFT-3.0.0.apk",
-    "pluginApkUrl":  "https://github.com/kenysmiles/HS-TFT-Releases/releases/download/v3.7.0/HSTFT-AutoTap-Plugin.apk",
-    "notes":  "HSTFT v3.7.0: LiveSync 4 nguồn Meta (Coaching, MetaTFT, TFTAcademy, Tactics.tools), Ghim tối đa 3 bài (1 Chính + 2 Dự phòng), Mini-Bar kéo thả tự do + thu gọn 1 dòng, Tự reset đếm tướng sang ván mới, Sao lưu/Khôi phục cấu hình 1 chạm (HSTFTCFG1), Cài/cập nhật Plugin AutoTap 1 chạm, Tối ưu CPU/pin \u0026 R8 giảm dung lượng APK."
+    "apkUrl":  "https://github.com/kenysmiles/HS-TFT-Releases/releases/download/v3.7.1/HSTFT-3.0.0.apk",
+    "pluginApkUrl":  "https://github.com/kenysmiles/HS-TFT-Releases/releases/download/v3.7.1/HSTFT-AutoTap-Plugin.apk",
+    "notes":  "HSTFT v3.7.1: Cập nhật icon gợi ý tướng Shop sang Mẫu 4 (Logo ĐTCL tròn 25x25 px) đặt gọn bên trong góc trên phải thẻ tướng."
 }
