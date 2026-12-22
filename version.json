@@ -1,7 +1,9 @@
 {
-    "versionCode":  18,
-    "versionName":  "3.6.3",
-    "apkUrl":  "https://github.com/kenysmiles/HS-TFT-Releases/releases/download/v3.6.3/HSTFT-3.0.0.apk",
-    "pluginApkUrl":  "https://github.com/kenysmiles/HS-TFT-Releases/releases/download/v3.6.3/HSTFT-AutoTap-Plugin.apk",
-    "notes":  "HSTFT v3.6.3: Gộp nhánh v3.6.2 (Meta đa nguồn, Lõi -\u003e Bài, icon cửa hàng game, fix crash khởi động) với các nâng cấp trên máy (Xoay bài \u0026 quét bảng Chuẩn bị đội hình, tab Tướng/Trang bị/Phần thưởng UTF-8 sạch, lưu vị trí bong bóng, kéo vào X đóng hoàn toàn app)."
+    "versionCode":  19,
+    "versionName":  "3.7.0",
+    "pluginVersionCode":  6,
+    "pluginVersionName":  "1.3.1",
+    "apkUrl":  "https://github.com/kenysmiles/HS-TFT-Releases/releases/download/v3.7.0/HSTFT-3.0.0.apk",
+    "pluginApkUrl":  "https://github.com/kenysmiles/HS-TFT-Releases/releases/download/v3.7.0/HSTFT-AutoTap-Plugin.apk",
+    "notes":  "HSTFT v3.7.0: LiveSync 4 nguồn Meta (Coaching, MetaTFT, TFTAcademy, Tactics.tools), Ghim tối đa 3 bài (1 Chính + 2 Dự phòng), Mini-Bar kéo thả tự do + thu gọn 1 dòng, Tự reset đếm tướng sang ván mới, Sao lưu/Khôi phục cấu hình 1 chạm (HSTFTCFG1), Cài/cập nhật Plugin AutoTap 1 chạm, Tối ưu CPU/pin \u0026 R8 giảm dung lượng APK."
 }
